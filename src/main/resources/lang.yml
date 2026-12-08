@@ -1,0 +1,64 @@
+# ==========================================================================
+# TURONCRAFT COSMETICS — ALOHIDA YANGI YIL KOSMETIKASI (lang.yml)
+# Standart til: O‘zbekcha (Lotin alifbosi) | Default language: Uzbek (Latin)
+# ==========================================================================
+
+language: "uz_latn"
+server-brand: "TURONCRAFT"
+
+prefix: '§d§lTURONCRAFT §8» §r'
+
+gui:
+  title: '§d§lTURONCRAFT §8| §bYangi Yil Kosmetikasi'
+  close-button: '§c✖ Menyuni yopish'
+  disable-all-button: '§c✖ Barcha kosmetikani o‘chirish'
+  status-equipped: '§a✔ Taqilgan (Yechish uchun bosing)'
+  status-unlocked: '§e✦ Ochiq (Taqish uchun bosing)'
+  status-locked: '§c🔒 Yopiq §8| §7Ruxsat yoki tadbir orqali ochiladi'
+
+cosmetics:
+  snow-aura:
+    name: '§b§l❄ Qor Bo‘roni Aurasi'
+    desc: 'Atrofingizda mayin qishki qor zarralari aylanib turadi.'
+  firework-trail:
+    name: '§6§l✦ Bayram Salyuti Izi'
+    desc: 'Har bir qadamingiz ortidan yorqin salyut uchqunlari sochiladi.'
+  aurora-ring:
+    name: '§3§l◈ Shimoliy Yog‘du Halqasi'
+    desc: 'Oyoqlaringiz ostida moviy va muz rangli shimoliy yog‘du halqasi hosil bo‘ladi.'
+  santa-hat:
+    name: '§c§l🎅 Qorbobo Qalpoqchasi'
+    desc: 'Boshingizga qizil va oq mo‘ynali bayram qalpoqchasini kiydiradi.'
+  tree-crown:
+    name: '§a§l🎄 Yangi Yil Archasi Toji'
+    desc: 'Yashil archa novdalari va yulduzcha bilan bezatilgan maxsus toj.'
+  snowman-head:
+    name: '§f§l☃ Qor Odam Niqobi'
+    desc: 'Quvnoq qor odam qiyofasidagi qishki bosh kiyim.'
+  festive-rocket:
+    name: '§d§l🎆 Bayram Mushagi Effekti'
+    desc: 'Serverga kirganingizda boshingiz uzra rang-barang Yangi yil mushagi otiladi.'
+
+messages:
+  equipped: '§d§lTURONCRAFT §8» §aSiz §e{cosmetic} §akosmetikasini taqdingiz!'
+  unequipped: '§d§lTURONCRAFT §8» §7Siz §e{cosmetic} §7kosmetikasini yechdingiz.'
+  disabled-all: '§d§lTURONCRAFT §8» §7Barcha faol Yangi yil kosmetikalari o‘chirildi.'
+  granted-player: '§a§lTABRIKLAYMIZ! §fSizga §e{cosmetic} §fkosmetikasi taqdim etildi!'
+  granted-admin: '§d§lTURONCRAFT §8» §e{player} §fo‘yinchisiga §a{cosmetic} §fberildi.'
+  reloaded: '§d§lTURONCRAFT §8» §aSozlamalar va til fayli (lang.yml) qayta yuklandi!'
+  help-lines:
+    - '§d§m---------§r §b★ TURONCRAFT KOSMETIKA YORDAMI ★ §d§m---------'
+    - '§e/kosmetika §8- §fYangi yil kosmetikalari menyusini ochish'
+    - '§e/kosmetika yechish §8- §fBarcha faol kosmetikalarni o‘chirish'
+    - '§e/kosmetika ber <o‘yinchi> <nomi|hammasi> §8- §fKosmetika berish §7(Admin)'
+    - '§e/kosmetika qaytayuklash §8- §flang.yml faylini yangilash §7(Admin)'
+    - '§d§m----------------------------------------------------'
+
+errors:
+  player-only: '§c§lXATOLIK! §fBu buyruqni faqat o‘yin ichidagi o‘yinchilar ishlata oladi!'
+  no-permission: '§c§lXATOLIK! §fSizda bu buyruqdan foydalanish uchun ruxsat yo‘q!'
+  cosmetic-locked: '§c§lYOPIQ! §fSizda §e{cosmetic} §fkosmetikası hali ochilmagan!'
+  helmet-occupied: '§c§lDIQQAT! §fBayram qalpog‘ini kiyish uchun avval boshingizdagi shlemni yeching!'
+  player-not-found: '§c§lXATOLIK! §e{player} §fnomli o‘yinchi hozir serverda emas!'
+  invalid-cosmetic: '§c§lXATOLIK! §fBunday kosmetika topilmadi. Mavjudlari: §e{list}'
+  usage-grant: '§c§lXATOLIK! §fFoydalanish: §e/kosmetika ber <o‘yinchi> <nomi|hammasi>'

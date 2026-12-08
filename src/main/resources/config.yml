@@ -1,0 +1,14 @@
+# ==========================================================================
+# TURONCRAFT COSMETICS — SOZLAMALAR (config.yml)
+# ==========================================================================
+
+server-name: "TURONCRAFT"
+default-language: "uz_latn"
+
+# Cosmetics unlocked by default for all players without requiring admin grant
+free-for-all:
+  - "SNOW_AURA"
+  - "SANTA_HAT"
+
+particles:
+  tick-interval: 4

@@ -1,0 +1,23 @@
+name: TuronCraftCosmetics
+version: '1.0.0'
+main: uz.turoncraft.cosmetics.TuronCraftCosmetics
+api-version: '1.21'
+authors: [TuronCraft Dev Team]
+description: TuronCraft serveri uchun alohida Yangi yil kosmetika plagini (Java 21, O‘zbekcha).
+
+commands:
+  kosmetika:
+    description: Yangi yil kosmetikalari menyusi va boshqaruv
+    aliases: [bezak, cosmetics]
+    usage: /kosmetika [yechish|yordam|ber|qaytayuklash]
+
+permissions:
+  turoncraft.cosmetics.use:
+    description: Kosmetika menyusini ochish ruxsati
+    default: true
+  turoncraft.cosmetics.all:
+    description: Barcha Yangi yil kosmetikalarini avtomatik ochish
+    default: op
+  turoncraft.cosmetics.admin:
+    description: O‘yinchilarga kosmetika berish va plaginni qayta yuklash
+    default: op
